@@ -1,0 +1,7 @@
+{
+  "name": "WearClarity",
+  "description": "Premium Christian apparel designed to spread the gospel of Christ with clarity and purpose. Minimalist aesthetics meets spiritual depth.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
